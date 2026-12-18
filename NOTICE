@@ -1,0 +1,19 @@
+Hafiza (الحافظة)
+Copyright (c) 2026 ZA ID LH
+
+Third-party assets
+------------------
+1. Cairo font، Copyright 2019 The Cairo Project Authors.
+   Licensed under the SIL Open Font License, Version 1.1.
+   https://github.com/googlefonts/cairo
+
+2. Space Grotesk font، Copyright 2018 The Space Grotesk Project Authors.
+   Licensed under the SIL Open Font License, Version 1.1.
+   https://github.com/floriankarsten/space-grotesk
+
+3. Material Icons، Copyright Google LLC.
+   Licensed under the Apache License, Version 2.0.
+   https://fonts.google.com/icons
+
+4. AndroidX, Material Components for Android, Room, Hilt, Gson, Robolectric ،
+   licensed under the Apache License, Version 2.0.

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+  <ImageButton
+      android:id="@+id/back"
+      android:layout_width="@dimen/min_touch"
+      android:layout_height="@dimen/min_touch"
+      android:layout_marginStart="@dimen/space_s"
+      android:layout_marginTop="@dimen/space_s"
+      android:background="?attr/selectableItemBackgroundBorderless"
+      android:contentDescription="@string/cancel"
+      android:src="@drawable/ic_back"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+
+  <TextView
+      android:id="@+id/title"
+      style="@style/Text.Hafiza.Title"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="@dimen/space_s"
+      android:layout_marginEnd="@dimen/space_l"
+      android:text="@string/privacy_title"
+      app:layout_constraintBottom_toBottomOf="@id/back"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/back"
+      app:layout_constraintTop_toTopOf="@id/back" />
+
+  <com.google.android.material.materialswitch.MaterialSwitch
+      android:id="@+id/hide_sensitive"
+      style="@style/Widget.Hafiza.Switch"
+      android:textAppearance="@style/Text.Hafiza.Body"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/min_touch"
+      android:layout_marginStart="@dimen/space_l"
+      android:layout_marginTop="@dimen/space_l"
+      android:layout_marginEnd="@dimen/space_l"
+      android:text="@string/privacy_hide"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/back" />
+
+  <TextView
+      android:id="@+id/excluded_title"
+      style="@style/Text.Hafiza.Label"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginStart="@dimen/space_l"
+      android:layout_marginTop="@dimen/space_l"
+      android:layout_marginEnd="@dimen/space_l"
+      android:text="@string/privacy_excluded"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/hide_sensitive" />
+
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@+id/list"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:clipToPadding="false"
+      android:paddingStart="@dimen/space_l"
+      android:paddingEnd="@dimen/space_l"
+      android:paddingTop="@dimen/space_s"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/excluded_title" />
+
+  <TextView
+      android:id="@+id/empty"
+      style="@style/Text.Hafiza.Body"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_margin="@dimen/space_l"
+      android:gravity="center"
+      android:text="@string/privacy_empty"
+      android:textColor="?attr/colorOnSurfaceVariant"
+      android:visibility="gone"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/excluded_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

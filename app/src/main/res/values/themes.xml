@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Theme.Hafiza" parent="Theme.Material3.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/md_primary</item>
+    <item name="colorOnPrimary">@color/md_on_primary</item>
+    <item name="colorPrimaryContainer">@color/md_primary_container</item>
+    <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+    <item name="colorSecondary">@color/md_secondary</item>
+    <item name="colorOnSecondary">@color/md_on_secondary</item>
+    <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+    <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+    <item name="colorTertiary">@color/md_tertiary</item>
+    <item name="colorOnTertiary">@color/md_on_tertiary</item>
+    <item name="colorSurface">@color/md_surface</item>
+    <item name="colorOnSurface">@color/md_on_surface</item>
+    <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+    <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+    <item name="colorOutline">@color/md_outline</item>
+    <item name="colorOutlineVariant">@color/md_outline_variant</item>
+    <item name="colorError">@color/md_error</item>
+    <item name="colorOnError">@color/md_on_error</item>
+    <item name="android:colorBackground">@color/md_surface</item>
+    <item name="colorOnBackground">@color/md_on_surface</item>
+    <item name="android:windowBackground">@color/md_surface</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="materialAlertDialogTheme">@style/ThemeOverlay.Hafiza.Dialog</item>
+  </style>
+
+  <style name="ThemeOverlay.Hafiza.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+    <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Hafiza.Dialog</item>
+  </style>
+  <style name="ShapeAppearance.Hafiza.Dialog" parent="">
+    <item name="cornerFamily">rounded</item>
+    <item name="cornerSize">@dimen/radius_card</item>
+  </style>
+
+  <style name="Text.Hafiza.Display" parent="TextAppearance.Material3.HeadlineLarge">
+    <item name="android:fontFamily">@font/cairo</item>
+    <item name="android:includeFontPadding">true</item>
+    <item name="android:lineSpacingMultiplier">1.15</item>
+    <item name="android:textSize">@dimen/text_display</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textColor">@color/md_on_surface</item>
+  </style>
+  <style name="Text.Hafiza.Title" parent="TextAppearance.Material3.TitleLarge">
+    <item name="android:fontFamily">@font/cairo</item>
+    <item name="android:includeFontPadding">true</item>
+    <item name="android:lineSpacingMultiplier">1.15</item>
+    <item name="android:textSize">@dimen/text_title</item>
+    <item name="android:textStyle">bold</item>
+    <item name="android:textColor">@color/md_on_surface</item>
+  </style>
+  <style name="Text.Hafiza.Body" parent="TextAppearance.Material3.BodyLarge">
+    <item name="android:fontFamily">@font/cairo</item>
+    <item name="android:textSize">@dimen/text_body</item>
+    <item name="android:textColor">@color/md_on_surface</item>
+    <item name="android:lineSpacingMultiplier">1.45</item>
+  </style>
+  <style name="Text.Hafiza.Label" parent="TextAppearance.Material3.LabelLarge">
+    <item name="android:fontFamily">@font/cairo</item>
+    <item name="android:textSize">@dimen/text_label</item>
+    <item name="android:textColor">@color/md_on_surface_variant</item>
+  </style>
+  <style name="Text.Hafiza.Caption" parent="TextAppearance.Material3.LabelSmall">
+    <item name="android:fontFamily">@font/cairo</item>
+    <item name="android:textSize">@dimen/text_caption</item>
+    <item name="android:textColor">@color/md_on_surface_variant</item>
+  </style>
+  <style name="Text.Hafiza.Latin" parent="Text.Hafiza.Body">
+    <item name="android:fontFamily">@font/space_grotesk</item>
+    <item name="android:textDirection">ltr</item>
+  </style>
+
+  <style name="Shape.Hafiza.Fab" parent="">
+    <item name="cornerFamily">rounded</item>
+    <item name="cornerSize">@dimen/radius_fab</item>
+  </style>
+  <style name="Shape.Hafiza.Card" parent="">
+    <item name="cornerFamily">rounded</item>
+    <item name="cornerSize">@dimen/radius_card</item>
+  </style>
+  <style name="Widget.Hafiza.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+    <item name="thumbTint">@color/switch_thumb_tint</item>
+    <item name="trackTint">@color/switch_track_tint</item>
+    <item name="trackDecorationTint">@color/switch_thumb_tint</item>
+  </style>
+
+  <style name="Widget.Hafiza.Chip" parent="Widget.Material3.Chip.Filter">
+    <item name="chipCornerRadius">@dimen/radius_chip</item>
+    <item name="android:textAppearance">@style/Text.Hafiza.Label</item>
+    <item name="chipMinHeight">@dimen/min_touch</item>
+  </style>
+  <style name="Widget.Hafiza.Card" parent="Widget.Material3.CardView.Elevated">
+    <item name="cardCornerRadius">@dimen/radius_card</item>
+    <item name="cardElevation">@dimen/card_elevation</item>
+    <item name="cardBackgroundColor">@color/md_surface_container</item>
+  </style>
+</resources>

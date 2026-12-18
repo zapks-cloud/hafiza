@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="md_primary">#B9AEFF</color>
+  <color name="md_on_primary">#1D1440</color>
+  <color name="md_primary_container">#3A2F7A</color>
+  <color name="md_on_primary_container">#E7E1FA</color>
+  <color name="md_secondary">#8FD3BE</color>
+  <color name="md_on_secondary">#06301F</color>
+  <color name="md_secondary_container">#1E4A3C</color>
+  <color name="md_on_secondary_container">#D8EDE4</color>
+  <color name="md_tertiary">#8FD3BE</color>
+  <color name="md_on_tertiary">#06301F</color>
+  <color name="md_surface">#17142B</color>
+  <color name="md_on_surface">#EFECFA</color>
+  <color name="md_surface_container">#211D38</color>
+  <color name="md_surface_container_high">#2A2545</color>
+  <color name="md_surface_variant">#2A2545</color>
+  <color name="md_on_surface_variant">#A9A2C8</color>
+  <color name="md_outline">#332C52</color>
+  <color name="md_outline_variant">#2A2545</color>
+  <color name="md_error">#F2B8B5</color>
+  <color name="md_on_error">#601410</color>
+  <color name="md_scrim">#000000</color>
+  <color name="type_text">#B9AEFF</color>
+  <color name="type_link">#8FD3BE</color>
+  <color name="type_number">#E7B36A</color>
+  <color name="type_email">#F0A6C0</color>
+  <color name="type_code">#8FC7E0</color>
+</resources>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+  <application
+      android:name=".App"
+      android:allowBackup="false"
+      android:icon="@mipmap/ic_launcher"
+      android:label="@string/app_name"
+      android:supportsRtl="true"
+      android:theme="@style/Theme.Hafiza">
+
+    <activity
+        android:name=".ui.SplashActivity"
+        android:exported="true"
+        android:theme="@style/Theme.Hafiza">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+
+    <activity android:name=".ui.OnboardingActivity" android:exported="false" />
+    <activity android:name=".ui.PermissionsActivity" android:exported="false" />
+    <activity
+        android:name=".ui.MainActivity"
+        android:exported="false"
+        android:windowSoftInputMode="adjustResize" />
+    <activity android:name=".ui.DetailActivity" android:exported="false" />
+    <activity android:name=".ui.GroupDetailActivity" android:exported="false" />
+    <activity android:name=".ui.PrivacyActivity" android:exported="false" />
+    <activity android:name=".ui.SearchActivity" android:exported="false" />
+
+    <service
+        android:name=".service.ClipAccessibilityService"
+        android:exported="true"
+        android:label="@string/app_name"
+        android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+      <intent-filter>
+        <action android:name="android.accessibilityservice.AccessibilityService" />
+      </intent-filter>
+      <meta-data
+          android:name="android.accessibilityservice"
+          android:resource="@xml/accessibility_service" />
+    </service>
+
+    <service
+        android:name=".service.ClipTileService"
+        android:exported="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:label="@string/app_name"
+        android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+      <intent-filter>
+        <action android:name="android.service.quicksettings.action.QS_TILE" />
+      </intent-filter>
+    </service>
+  </application>
+</manifest>
