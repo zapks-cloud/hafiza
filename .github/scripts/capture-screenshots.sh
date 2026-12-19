@@ -28,5 +28,11 @@ done
 
 echo "== crash log =="
 adb logcat -d -b crash | tail -40 || true
+echo "== diag =="
+mkdir -p diag
+adb shell dumpsys activity activities | grep -iE "mResumedActivity|topResumedActivity" | head -5 || true
+adb shell dumpsys window | grep -iE "mCurrentFocus|mFocusedApp" | head -5 || true
+adb exec-out screencap -p > diag/diag-after-launch.png || true
+ls -l diag || true
 echo "== capturing =="
 python3 .github/scripts/capture_screenshots.py
