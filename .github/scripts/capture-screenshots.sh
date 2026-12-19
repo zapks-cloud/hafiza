@@ -26,5 +26,7 @@ for p in android.permission.POST_NOTIFICATIONS android.permission.ACCESS_FINE_LO
   adb shell pm grant com.zaid.hafiza "$p" || true
 done
 
+echo "== crash log =="
+adb logcat -d -b crash | tail -40 || true
 echo "== capturing =="
 python3 .github/scripts/capture_screenshots.py
